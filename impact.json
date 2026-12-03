@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "status": "unpublished",
+  "period_start": null,
+  "period_end": null,
+  "verification_date": null,
+  "metrics": {
+    "unique_participants": null,
+    "basketball_sessions": null,
+    "digital_sessions": null
+  }
+}
